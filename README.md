@@ -133,7 +133,7 @@ Open source is the undisputed engine of self-hosted game streaming. Below are th
 
 - **[Distalink](https://github.com/DJJunova/Distalink)**  
   [![Stars](https://img.shields.io/github/stars/DJJunova/Distalink?style=social&color=white)](https://github.com/DJJunova/Distalink/stargazers)  
-  *Windows PS5 and PS4 Remote Play client built on chiaki-ng's protocol library.* Decodes the stream on the GPU and upscales it to 4K with RTX Video Super Resolution or an experimental DLSS mode, with optional frame generation (x2 to x6), HDR10 output and DualSense support.
+  *Windows remote play client for PS5, PS4 and Xbox.* Decodes the stream on the GPU and upscales it to 4K with RTX Video Super Resolution, DLSS 5, DLSS 4.5, FSR or XeSS, with frame generation up to the display's refresh rate, HDR10 output, capture card input, DualSense support and an interface usable with the controller.
 
 ---
 
